@@ -1759,30 +1759,252 @@ html {
   }
 }
 .footer-divider {
-    width: 100%;
-    height: 1px;
-    background: rgba(255, 255, 255, 0.12);
-    margin: 25px 0 20px;
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.12);
+  margin: 25px 0 20px;
 }
 
 .footer .copyright {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    gap: 8px;
-    border: none;
-    margin: 0 auto;
-    padding: 0 15px;
-    color: #a9a1af;
-    font-size: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+  border: none;
+  margin: 0 auto;
+  padding: 0 15px;
+  color: #a9a1af;
+  font-size: 0.75rem;
 }
 
 .footer .copyright b {
-    color: #E3804B;
+  color: #e3804b;
 }
 
-#Enoch{
-  color:#E3804B ;
+#Enoch {
+  color: #e3804b;
+}
+
+/* Charcoal #33373B, Ivory #F6F1E4, Champagne Gold #CDAE74 */
+:root {
+  --cream: #33373b;
+  --sand: #cdae74;
+  --sage: #cdae74;
+  --stone: #cdae74;
+  --mist: #43484d;
+  --white: #3b4044;
+  --ink: #f6f1e4;
+  --muted: rgba(246, 241, 228, 0.76);
+  --line: rgba(246, 241, 228, 0.14);
+}
+
+/* Backgrounds */
+body,
+.site-header,
+.nav-links,
+.nav-links.open {
+  background-color: #33373b;
+  color: #f6f1e4;
+}
+.site-header {
+  background-color: rgba(51, 55, 59, 0.92);
+}
+.section-soft,
+.footer,
+.preview-content {
+  background: #3b4044;
+  color: #f6f1e4;
+}
+.footer {
+  background: #2b2e32;
+  border-top-color: rgba(205, 174, 116, 0.35);
+}
+.info-card,
+.skill-card,
+.project-card,
+.contact-form,
+.floating-note,
+.progress-center,
+.about-photo,
+.journey-photo-card {
+  background: #3b4044;
+  color: #f6f1e4;
+}
+.project-preview,
+.contact-form input,
+.contact-form textarea {
+  background: #43484d;
+}
+.preview-cards i {
+  background: #50565b;
+}
+.iframe-wrap iframe {
+  background: #f6f1e4;
+}
+.progress-visual {
+  background: radial-gradient(
+    circle at center,
+    rgba(205, 174, 116, 0.22),
+    #33373b 68%
+  );
+}
+
+/* Gold accents */
+.nav-links a:hover,
+.eyebrow,
+.card-subtitle,
+.browser-bar small,
+.preview-nav,
+.preview-hero small,
+.project-number,
+.about-photo figcaption span,
+.journey-photo-card figcaption span,
+.skill-symbol,
+.skill-kicker,
+.progress-center span,
+.progress-status,
+.footer-links h3,
+.footer-contact h3,
+.footer-email,
+.footer-links > a:hover,
+.footer a:hover,
+.footer .copyright b,
+.nav-links a.active:not(.nav-cta),
+#Enoch {
+  color: #cdae74;
+}
+.status-dot,
+.typing-cursor,
+.progress-dot,
+.browser-bar > span,
+.nav-links a:not(.nav-cta)::after,
+.nav-links a.active:not(.nav-cta)::after {
+  background: #cdae74;
+}
+
+/* Buttons */
+.button,
+.button-dark,
+.button-outline,
+.submit-button,
+.nav-cta,
+.preview-button {
+  background: #cdae74;
+  color: #33373b;
+  border-color: #cdae74;
+}
+.button:hover,
+.button-dark:hover,
+.button-outline:hover,
+.submit-button:hover,
+.nav-cta:hover {
+  background: #dcc391;
+  color: #33373b;
+  border-color: #dcc391;
+}
+.nav-links a.nav-cta,
+.nav-links a.nav-cta:hover,
+.contact-item > span,
+.contact-item:hover > span,
+.preview-label,
+.footer-top-link span,
+.footer-top-link:hover span,
+.footer-socials a:hover,
+.footer .footer-socials a:hover {
+  color: #33373b;
+}
+.contact-item:hover > span,
+.footer-top-link:hover span,
+.footer-socials a:hover {
+  background: #cdae74;
+  border-color: #cdae74;
+}
+
+/* Ivory text */
+.pill,
+.typed-name,
+.footer-brand,
+.footer-top-link,
+.progress-center small,
+.skill-list span,
+.skill-logo-item span,
+.footer-socials a,
+.about-photo figcaption,
+.about-photo figcaption b,
+.journey-photo-card figcaption,
+.journey-photo-card figcaption b {
+  color: #f6f1e4;
+}
+.footer-links > a,
+.footer-about > p,
+.footer-contact > p,
+.footer .copyright {
+  color: rgba(246, 241, 228, 0.72);
+}
+
+/* Tints and borders */
+.about-tags span,
+.project-tags span,
+.skill-list span,
+.skill-symbol,
+.progress-chip,
+.footer-socials a {
+  background: rgba(205, 174, 116, 0.16);
+  border-color: rgba(205, 174, 116, 0.45);
+}
+.skill-card,
+.progress-visual,
+.skill-logo-item {
+  border-color: rgba(205, 174, 116, 0.35);
+}
+.skill-logo-item {
+  background: rgba(51, 55, 59, 0.55);
+}
+.skill-logo-item:hover {
+  background: rgba(205, 174, 116, 0.14);
+  border-color: #cdae74;
+}
+.progress-orbit,
+.orbit-two {
+  border-color: rgba(205, 174, 116, 0.5);
+}
+.progress-center,
+.text-link,
+.contact-form input:focus,
+.contact-form textarea:focus,
+.skill-card:hover {
+  border-color: #cdae74;
+}
+.project-card:hover,
+.info-card:hover,
+.about-photo,
+.journey-photo-card,
+.footer-email {
+  border-color: rgba(205, 174, 116, 0.45);
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+  box-shadow: 0 0 0 3px rgba(205, 174, 116, 0.25);
+}
+.progress-dot {
+  box-shadow: 0 0 0 5px rgba(205, 174, 116, 0.16);
+}
+.photo-frame {
+  border-color: rgba(59, 64, 68, 0.85);
+}
+.about-photo:after,
+.journey-photo-card:after {
+  background: linear-gradient(transparent, rgba(51, 55, 59, 0.9));
+}
+.about-photo figcaption {
+  background: rgba(51, 55, 59, 0.78);
+  border-color: rgba(246, 241, 228, 0.16);
+}
+.journey-photo-card figcaption {
+  background: none;
+}
+.footer-divider {
+  background: rgba(246, 241, 228, 0.12);
 }
